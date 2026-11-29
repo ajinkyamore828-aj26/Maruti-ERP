@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Production build artifacts
+dist/
+dist-ssr/
+build/
+
+# Environment variables
+.env
+.env.*.local
+
+# SQLite Database files (WAL, shm, journal)
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+polymeros.db
+maruti_polymers.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
